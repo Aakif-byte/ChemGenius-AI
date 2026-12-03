@@ -3181,3 +3181,377 @@ footer {
     font-size: 12px;
   }
 }
+
+/* =====================================
+   MOBILE RESPONSIVENESS FIX
+===================================== */
+
+@media (max-width: 760px) {
+  .app {
+    width: 100%;
+    max-width: 100%;
+    padding: 15px;
+    overflow-x: hidden;
+  }
+
+  .content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    width: 100%;
+  }
+
+  .table-section,
+  .detail-panel {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .section-heading > div {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .table-controls {
+    width: 100%;
+    min-width: 0;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .search-box input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .table-controls select {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .table-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .periodic-grid {
+    min-width: 1050px;
+  }
+
+  .welcome {
+    padding: 20px;
+    margin: 20px 0;
+  }
+
+  .hero-atom {
+    width: 55px;
+    height: 55px;
+  }
+
+  .detail-panel {
+    padding: 16px;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 400px) {
+  .app {
+    padding: 12px;
+  }
+
+  .chem-navbar-inner {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .chem-brand-text strong {
+    font-size: 14px;
+  }
+
+  .chem-brand-text small {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .chem-nav-right {
+    gap: 7px;
+  }
+
+  .language-trigger {
+    padding: 7px;
+    gap: 5px;
+  }
+}
+
+/* =========================================
+   CHEMGENIUS - PERIODIC TABLE MOBILE FIX
+========================================= */
+
+@media (max-width: 760px) {
+
+  /* Main application */
+  .app {
+    width: 100%;
+    max-width: 100%;
+    padding: 15px;
+    overflow-x: clip;
+  }
+
+  /* Main header */
+  .topbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .header-tag {
+    font-size: 10px;
+    padding: 7px 10px;
+  }
+
+  /* Welcome section */
+  .welcome {
+    padding: 20px;
+    margin: 25px 0;
+    gap: 12px;
+  }
+
+  .hero-atom {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+  }
+
+  /* Periodic table and details */
+  .content {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    gap: 22px;
+  }
+
+  .table-section,
+  .detail-panel {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Heading */
+  .section-heading {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  /* Search and category controls */
+  .table-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .search-box {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .search-box input {
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+    box-sizing: border-box;
+  }
+
+  .table-controls select {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  /* Periodic table horizontal scrolling */
+  .table-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .periodic-grid {
+    min-width: 1050px;
+  }
+
+  /* Element details */
+  .detail-panel {
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 400px) {
+  .app {
+    padding: 12px;
+  }
+
+  .brand h1 {
+    font-size: 17px;
+  }
+
+  .header-tag {
+    max-width: 100%;
+  }
+
+  .welcome {
+    padding: 16px;
+  }
+
+  .welcome h2 {
+    font-size: 24px;
+  }
+}
+
+/* =========================================
+   CHEMGENIUS - PERIODIC TABLE MOBILE FIX
+========================================= */
+
+@media (max-width: 760px) {
+
+  /* Main application */
+  .app {
+    width: 100%;
+    max-width: 100%;
+    padding: 15px;
+    overflow-x: clip;
+  }
+
+  /* Main header */
+  .topbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .header-tag {
+    font-size: 10px;
+    padding: 7px 10px;
+  }
+
+  /* Welcome section */
+  .welcome {
+    padding: 20px;
+    margin: 25px 0;
+    gap: 12px;
+  }
+
+  .hero-atom {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+  }
+
+  /* Periodic table and details */
+  .content {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    gap: 22px;
+  }
+
+  .table-section,
+  .detail-panel {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Heading */
+  .section-heading {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  /* Search and category controls */
+  .table-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .search-box {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .search-box input {
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+    box-sizing: border-box;
+  }
+
+  .table-controls select {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  /* Periodic table horizontal scrolling */
+  .table-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .periodic-grid {
+    min-width: 1050px;
+  }
+
+  /* Element details */
+  .detail-panel {
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 400px) {
+  .app {
+    padding: 12px;
+  }
+
+  .brand h1 {
+    font-size: 17px;
+  }
+
+  .header-tag {
+    max-width: 100%;
+  }
+
+  .welcome {
+    padding: 16px;
+  }
+
+  .welcome h2 {
+    font-size: 24px;
+  }
+}
+
