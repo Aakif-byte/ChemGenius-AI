@@ -165,11 +165,13 @@ function parseFormula(formula: string): AtomCount {
       throw new Error('Invalid hydrate multiplier or formula.')
     }
 
-    const tokens = componentFormula.match(/[A-Z][a-z]?|\d+|[()]/g)
+    const matchedTokens = componentFormula.match(/[A-Z][a-z]?|\d+|[()]/g)
 
-    if (!tokens || tokens.join('') !== componentFormula) {
-      throw new Error('Invalid element symbol or chemical formula.')
-    }
+	if (!matchedTokens || matchedTokens.join('') !== componentFormula) {
+  	throw new Error('Invalid element symbol or chemical formula.')
+	}	
+
+const tokens: string[] = matchedTokens
 
     let position = 0
 

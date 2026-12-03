@@ -3,10 +3,6 @@ import { useState } from 'react'
 import { CheckCircle2, FlaskConical, RotateCcw } from 'lucide-react'
 import { useLanguage } from '../i18n/LanguageContext'
 
-interface ParsedEquation {
-  reactants: string[]
-  products: string[]
-}
 
 interface AtomCounts {
   [element: string]: number
